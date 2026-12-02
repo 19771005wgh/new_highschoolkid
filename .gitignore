@@ -1,0 +1,59 @@
+# ============================================================================
+# 115 學年度高一新生網路報到系統 — .gitignore
+# 資安原則：嚴格防止新生錄取名冊、證件照片、加密備份與金鑰誤推至公開 Repo
+# ============================================================================
+
+# 試算表與名冊檔案（嚴禁上傳）
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.xlsm
+*.ods
+*.numbers
+
+# 學生證件、戶口名簿、意向書與各類影像／文件檔（嚴禁上傳）
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.bmp
+*.heic
+*.heif
+*.tif
+*.tiff
+*.doc
+*.docx
+
+# 封存與離線備份檔（嚴禁上傳）
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.bak
+
+# 環境變數、金鑰與憑證（嚴禁上傳）
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+credentials.json
+service-account*.json
+token.json
+
+# 作業系統與編輯器暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.log
