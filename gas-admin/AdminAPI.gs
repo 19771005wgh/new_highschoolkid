@@ -483,7 +483,7 @@ function setupSpreadsheetTemplate() {
       ['END_TIME', '2026/07/12 17:00:00', '開放報到結束時間（YYYY/MM/DD HH:mm:ss，台灣時間）'],
       ['FOLDER_ID_INTENT', '', '意向書私人 Google Drive 資料夾 ID（網址 folders/ 後方字串）'],
       ['FOLDER_ID_HOUSEHOLD', '', '戶口名簿私人 Google Drive 資料夾 ID（網址 folders/ 後方字串）'],
-      ['WATERMARK_TEXT', '僅供中港高中 115 學年度新生報到查驗使用', '戶口名簿上傳時自動壓印之斜角浮水印文字']
+      ['WATERMARK_TEXT', '僅供 115 學年度新生報到查驗使用', '戶口名簿上傳時自動壓印之斜角浮水印文字']
     ];
     // 須先套用純文字格式再寫入值，避免 START_TIME / END_TIME 被試算表轉為日期序號
     settingsSheet.getRange('B2:B6').setNumberFormat('@');
