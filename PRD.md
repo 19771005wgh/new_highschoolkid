@@ -6,7 +6,7 @@
 
 ## 1. 專案基本資訊
 
-- **專案名稱**：`new_highschoolkid`（臺中市立中港高級中學 115 學年度高一新生網路報到系統，含跨校研習沙盒體驗包 `conference-demo`）
+- **專案名稱**：`new_highschoolkid`（115 學年度高一新生網路報到系統，含跨校研習沙盒體驗包 `conference-demo`）
 - **協作頻道**：Slack `Big_Hui` / `🔒 #ai-development`（Channel ID: `C0CLDE23606`）
 - **協作模式**：Slack 雙 AI 協作（ChatGPT 規劃與審查 × Gemini / Antigravity 實作與修正 × 人工核准）
 - **最後更新**：2026-12-11
