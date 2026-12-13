@@ -1,4 +1,4 @@
-# 115 學年度高一新生網路報到系統（臺中市立中港高級中學）
+# 115 學年度高一新生網路報到系統
 
 本系統採用**前後端分離**與**學生端／管理端獨立部署**之資安隔離架構，結合 **GitHub Pages**（靜態前端）、**Google Apps Script (GAS)**（雙獨立 Web App API）與 **私人 Google 試算表／Google Drive**，提供新生與家長免登入 Google 帳號的手機優先報到體驗，以及校內註冊組與電訪團隊的即時審圖、催收與權限分級管理後台。
 
@@ -117,7 +117,7 @@ new_highschoolkid/
 
 | 欄名 | 0-based 索引 | 標題名稱 | 說明 |
 | :---: | :---: | :--- | :--- |
-| **A** | `0` | 校內 Email | 校內 Google Workspace 信箱（比對時不分大小寫），例：`registrar@cgsh.tc.edu.tw` |
+| **A** | `0` | 校內 Email | 校內 Google Workspace 信箱（比對時不分大小寫），例：`registrar@example.edu.tw` |
 | **B** | `1` | 稱呼 | 顯示於後台右上角與備註紀錄前綴，例：`註冊組長`、`林老師`、`工讀生A` |
 | **C** | `2` | 角色 | 嚴格限填以下三種之一：`管理員`、`審核與電訪`、`僅電訪` |
 
@@ -138,7 +138,7 @@ new_highschoolkid/
 | `END_TIME` | `2026/07/12 17:00:00` | 開放線上報到截止時間（台灣時間 `Asia/Taipei`）；逾時無法送出報到。 |
 | `FOLDER_ID_INTENT` | `（填入意向書資料夾 ID）` | **必填**。私人 Google Drive「意向書」資料夾 ID（網址 `folders/` 後字串）。 |
 | `FOLDER_ID_HOUSEHOLD` | `（填入戶口名簿資料夾 ID）` | **必填**。私人 Google Drive「戶口名簿」資料夾 ID（網址 `folders/` 後字串）。 |
-| `WATERMARK_TEXT` | `僅供中港高中 115 學年度新生報到查驗使用` | 學生上傳戶口名簿時由瀏覽器 Canvas 自動斜角壓印之紅字浮水印文字。 |
+| `WATERMARK_TEXT` | `僅供 115 學年度新生報到查驗使用` | 學生上傳戶口名簿時由瀏覽器 Canvas 自動斜角壓印之紅字浮水印文字。 |
 
 ---
 
@@ -273,7 +273,7 @@ GitHub Repository → [ Settings ] → 左側選單 [ Pages ]
 ### A. 試算表與設定檢查
 - [ ] `系統設定` 的 `START_TIME`、`END_TIME` 為正確台灣時間（`YYYY/MM/DD HH:mm:ss`）且儲存格格式為純文字（未變為浮點序號）。
 - [ ] `FOLDER_ID_INTENT` 與 `FOLDER_ID_HOUSEHOLD` 已正確填入，且兩個 Drive 資料夾權限皆為「受限制（僅限自己）」。
-- [ ] `WATERMARK_TEXT` 文字正確（預設：`僅供中港高中 115 學年度新生報到查驗使用`）。
+- [ ] `WATERMARK_TEXT` 文字正確（預設：`僅供 115 學年度新生報到查驗使用`）。
 - [ ] `報到主表` A~D 欄已匯入正式名冊，確認聯絡電話前導 `0` 未遺失、身分證號無多餘空白。
 - [ ] `授權名單` 已登錄全體審核與電訪人員校內 Email，且角色（`管理員` / `審核與電訪` / `僅電訪`）分級正確。
 
